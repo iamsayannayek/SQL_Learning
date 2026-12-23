@@ -107,3 +107,8 @@ WHERE first_name LIKE '%r%';
 SELECT *
 FROM customers
 WHERE first_name LIKE '__r%';
+
+-- Q. Find all customers names whose first name starts with the Vowels.
+SELECT *
+FROM customers
+WHERE first_name LIKE '[AEIOU]%';
