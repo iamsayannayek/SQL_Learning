@@ -112,3 +112,12 @@ WHERE first_name LIKE '__r%';
 SELECT *
 FROM customers
 WHERE first_name LIKE '[AEIOU]%';
+
+
+SELECT CAST(
+    CEILING(
+        AVG(
+         CAST(Salary AS FLOAT)) - AVG(CAST(REPLACE(Salary, '0', '') AS FLOAT))
+    ) AS INT
+)
+FROM EMPLOYEES;
